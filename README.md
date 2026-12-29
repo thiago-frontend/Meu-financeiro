@@ -1,75 +1,82 @@
-# React + TypeScript + Vite
+# 💰 Dashboard Financeiro Pessoal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um dashboard desenvolvido para facilitar o controle das finanças pessoais, permitindo acompanhar receitas, organizar despesas, visualizar o saldo disponível e estabelecer metas financeiras.
 
-Currently, two official plugins are available:
+O objetivo do projeto é oferecer uma visão clara da saúde financeira mensal, ajudando no planejamento e na tomada de decisões sobre o uso do dinheiro.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Preview
 
-## React Compiler
+![Dashboard Financeiro](./docs/preview.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Funcionalidades
 
-## Expanding the ESLint configuration
+- **Resumo financeiro:** visualização das entradas, despesas fixas, gastos variáveis e saldo livre.
+- **Controle de receitas e despesas:** cadastro e gerenciamento de movimentações financeiras.
+- **Filtro mensal:** seleção do período para consultar os lançamentos e indicadores.
+- **Gráficos financeiros:** comparação entre entradas e saídas e visualização dos gastos por categoria.
+- **Histórico de movimentações:** acompanhamento dos lançamentos realizados, com opção de exclusão.
+- **Metas financeiras:** cadastro de objetivos, acompanhamento do progresso e registro de contribuições.
+- **Armazenamento local:** persistência dos dados utilizando LocalStorage.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tecnologias utilizadas
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- React
+- TypeScript
+- Tailwind CSS
+- JavaScript
+- HTML5
+- CSS3
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 📂 Organização do projeto
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+O projeto foi desenvolvido com componentes separados por responsabilidade, facilitando a manutenção e a organização do código.
 
+- `components/` — componentes da interface e funcionalidades do dashboard.
+- `hooks/` — hooks personalizados, incluindo o gerenciamento do LocalStorage.
+- `types/` — definições e tipagens utilizadas na aplicação.
+- `utils/` — funções auxiliares e cálculos financeiros.
+- `App.tsx` — componente principal responsável pela integração das funcionalidades.
+
+## 💻 Como executar o projeto
+
+**1. Clone o repositório:**
+
+```bash
+git clone URL_DO_REPOSITORIO
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+**2. Entre na pasta do projeto:**
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd nome-do-projeto
 ```
+
+**3. Instale as dependências:**
+
+```bash
+npm install
+```
+
+**4. Execute a aplicação:**
+
+```bash
+npm run dev
+```
+
+## 🎯 Objetivo do projeto
+
+Este projeto foi desenvolvido com o propósito de colocar em prática conhecimentos de desenvolvimento frontend, trabalhando com componentes reutilizáveis, tipagem com TypeScript, gerenciamento de estados, persistência de dados e construção de interfaces responsivas.
+
+Também representa uma oportunidade de desenvolver soluções que atendam a necessidades reais do cotidiano.
+
+## 👨‍💻 Desenvolvedor
+
+**Thyago José**
+
+Desenvolvedor Web Júnior | Frontend
+
+- GitHub: https://github.com/thiago-frontend
+
+---
+
+⭐ Se este projeto chamou sua atenção, fique à vontade para explorar o código!
