@@ -6,7 +6,7 @@ O objetivo do projeto é oferecer uma visão clara da saúde financeira mensal, 
 
 ## 📸 Preview
 
-![Dashboard Financeiro](./docs/preview.png)
+<img width="1307" height="585" alt="meu-financeiro" src="https://github.com/user-attachments/assets/42d42bad-da81-4c84-b965-02441d65f49f" />
 
 ## 🚀 Funcionalidades
 
